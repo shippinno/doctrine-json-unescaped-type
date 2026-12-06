@@ -12,7 +12,7 @@ class JsonUnescapedType extends JsonType
     /**
      * {@inheritdoc}
      */
-    public function convertToDatabaseValue($value, AbstractPlatform $platform = null)
+    public function convertToDatabaseValue($value, ?AbstractPlatform $platform = null)
     {
         if (null === $value) {
             return null;
